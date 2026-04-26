@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tercer Ejercicio</title>
+
+    <script>
+        var i=0;
+        codigo=new Array (23,67,34,21,76,54);
+        nombre=new Array("IVAN","ANDRES","LARISSA","ALBERTO","GRACIELA","ADALBERTO");
+        apellido=new Array("PETRLIK","PETRLIK","PETRLIK","PETRLIK","VASQUEZ","PETRLIK");
+        sexo=new Array("MASCULINO","MASCULINO","FEMENINO","MASCULINO","FEMENINO","MASCULINO");
+        estado=new Array("SOLTERO","CASADO","SOLTERO","SOLTERO","SOLTERO","VIUDO");
+    </script>
+</head>
+<body>
+    <script>
+        document.write("<center>");
+            document.write("<h2>BIENVENIDO DE NUEVO</h2>")
+            document.write("<table border='10'>");
+                document.write("<tr> ");
+                    document.write("<td>CODIGO</td> ");
+                    document.write("<td>NOMBRE</td> ");
+                    document.write("<td>APELLIDO</td> ");
+                    document.write("<td>SEXO</td> ");
+                    document.write("<td>ESTADO CIVIL</td> ");
+                document.write("</tr> ");
+                
+                for(i=0;i<codigo.length;i++)
+                {
+                    document.write("<tr> ");
+                    document.write("<td>"+codigo[i]+"</td> ");
+                    document.write("<td>"+nombre[i]+"</td> ");
+                    document.write("<td>"+apellido[i]+"</td> ");
+                    document.write("<td>"+sexo[i]+"</td> ");
+                    document.write("<td>"+estado[i]+"</td> ");   
+                    document.write("</tr> ");    
+                }
+            document.write("</table> ");
+            document.write("<br>");
+            document.write("<form action='/ejerc3'>");
+                document.write("<button type='submit'>Salir</button>");
+            document.write("</form>");
+        document.write("</center>");    
+    </script>
+</body>
+</html>
